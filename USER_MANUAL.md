@@ -65,7 +65,7 @@ Staff entries are sent for approval. They count in the totals only after an Owne
 - **Customers & suppliers** shows what each person owes you or you owe them, with a statement for each.
 
 ### Saving and sharing
-- **Automatic saving:** each change is saved to the file on your computer's Drive folder shortly after you make it.
+- **Automatic saving:** each change is saved to the file on your Drive folder shortly after you make it.
 - **Sync now:** saves the file again immediately. Use it when you want to be sure.
 - **Last updated:** the header shows when the file was last saved.
 
@@ -75,10 +75,8 @@ Staff entries are sent for approval. They count in the totals only after an Owne
 
 Android cannot save straight into a Drive file, so it works in two steps:
 
-1. **Opening the file:** on the login screen, tap the file box and choose `business_book.json` from Downloads or from Google Drive.
-2. **Saving changes:** tap **Download file** (or **Download copy**). The file saves to Downloads. Then, in the Google Drive app, upload it to the `Business Book` folder and choose **Replace**.
-
-Tip: in the Google Drive app, you can tap the file's three dots and choose **Make available offline** to keep a copy on the phone.
+1. **Opening the file:** on the login screen, tap the file box and choose `business_book.json` from shared Google Drive folder.
+2. **Saving changes:** Fulfill required task and after completion tap **Sync now** and hence data is Google Drive file.
 
 ---
 
@@ -133,22 +131,7 @@ Click **Settings**, then **Change my password**.
 
 ---
 
-## 10. For the Owner: updating the app
-
-Each new version changes two things in the repository: `index.html` and `version.json`.
-1. Open the repository on GitHub.
-2. Click **Add file → Upload files**, drag in the updated `index.html` and `version.json`, and click **Commit changes**.
-3. Wait one to two minutes. The new version is published automatically.
-4. Tell users to click **Check for updates** in Settings.
-
-**Planned maintenance notice**
-- The notice lives in a separate file called `notice.js`. It is commented out, so nothing shows.
-- Before an update: remove the `// ` at the start of the `MAINTENANCE` line, check the times, and upload `notice.js`.
-- After the update: put the `// ` back and upload `notice.js` again.
-
----
-
-## 11. Limits to know
+## 10. Limits to know
 
 - The app is for a small business. It does not handle stock details, payroll, several currencies, or several branches.
 - Tax and depreciation entries show how to record amounts. Confirm the rates and rules with an accountant.
