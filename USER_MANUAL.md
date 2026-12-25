@@ -18,7 +18,8 @@ Business Book is a simple money book for a small business. It records sales, pur
 
 - A Google Drive folder that everyone who needs the data can open. For example, `Business Book` in your Drive.
 - Chrome or Edge on a computer for the owner's work. Chrome on Android for viewing and quick updates.
-- The app address (the GitHub Pages link for this repository).
+- The app address (the GitHub Pages link for this repository). `**https://the-kasheez.github.io/business-book/**`
+
 
 ---
 
