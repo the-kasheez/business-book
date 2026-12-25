@@ -1,0 +1,4 @@
+{
+  "version": "4.2.3",
+  "notes": "Fixes: role changes apply after login; version and update badge; deployment notice moved to notice.js."
+}
