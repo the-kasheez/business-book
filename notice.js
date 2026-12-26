@@ -3,4 +3,4 @@
 // To remove it after the update: put the // back at the start of that line and upload notice.js again.
 // For any other general message: remove the // at the start of the NOTICE line, write your text inside the quotes, and upload notice.js.
 //const MAINTENANCE={text:'Business Book is being updated. Save your work first.'};
-//const NOTICE='Half leave for today!';
+const NOTICE='Save your work before logging out, otherwise you will be cooked💀. Work under process!';
