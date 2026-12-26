@@ -85,7 +85,7 @@ let dirty=false,saveFailed=false,needPermission=false,saveTimer=null;
 let fh=null,lastSaved=null,unsaved=false;
 // Linking and auto-save need a browser feature that Android browsers do not have.
 const hasFS=!!(window.showOpenFilePicker&&window.showSaveFilePicker);
-let view='home',form='sale',draft={},editing=null,msg='',period='today',from=null,to=null,party='';
+let view='home',form='sale',draft={},editing=null,msg='',period='28 days',from=null,to=null,party='';
 
 /* ================= Browser memory (survives refresh; holds the file link) ================= */
 const DB=new Promise((res,rej)=>{const r=indexedDB.open('businessbook',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)});
