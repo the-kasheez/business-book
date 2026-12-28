@@ -89,7 +89,7 @@ let pendingRecovery=null,recoveryMode=false,mustReset=false;
 let INVTAB='stock';
 // Linking and auto-save need a browser feature that Android browsers do not have.
 const hasFS=!!(window.showOpenFilePicker&&window.showSaveFilePicker);
-let view='home',form='sale',draft={},editing=null,msg='',period='today',from=null,to=null,party='';
+let view='home',form='sale',draft={},editing=null,msg='',period='28 days',from=null,to=null,party='';
 const fail=m=>{msg=m;render()};
 function stop(m){msg=m;return false}
 function txn(fn){const sI=JSON.parse(JSON.stringify(INV)),sE=JSON.parse(JSON.stringify(E)),sQ=seq;const r=fn();if(r!==true){INV=sI;E=sE;seq=sQ}return r===true}
